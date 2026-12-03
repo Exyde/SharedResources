@@ -74,49 +74,66 @@ Curated tools, learning resources, and references across dev, art, 3D, audio, an
 
 ## Misc / Unknown / To classify
 
-- [QLC+](https://www.qlcplus.org/) — DMX lighting control
-- [EbSynth](https://ebsynth.com/) — Video stylization
-- [Maxime Touroute — Live Maker](https://maximetouroute.com/fr/live-maker/) — Live performance tool
-- [OSINT FR — Tools](https://osintfr.com/outils/) — OSINT toolkit
-- GameRig CG Dive 
-- ReShade
-- Pixie Editor 
-- Insta Mat
-- Dekogon / Megascan / Brushify 
-- Flowscape
-- Houdini
-- [Spout (Zeal)](https://spout.zeal.co/)
-- [VFXMeshLab](https://github.com/PudinKiller/VFXMeshLab)
-- [pocket-tts (Kyutai)](https://github.com/kyutai-labs/pocket-tts)
-- [they_live_adblocker](https://github.com/davmlaw/they_live_adblocker)
-- [career-ops](https://github.com/santifer/career-ops)
-- [Mesh2motion](https://mesh2motion.org) — animals rigging
-- Monstermash — animals
-- MediaPipe
-- Blender MCP
-- INKFORM
-- [Algorithm Visualizer](https://algorithm-visualizer.org/)
-- Claude Code Plugin — "Understand Anything"
-- [claude-carbon methodology](https://github.com/gwittebolle/claude-carbon/blob/main/METHODOLOGY.md)
-- [Wario Style Synth](https://www.wario.style/)
+| Name                                                                                               | Type                              | Notes       |
+| -------------------------------------------------------------------------------------------------- | --------------------------------- | ----------- |
+| [QLC+](https://www.qlcplus.org/)                                                                   | DMX lighting control              |             |
+| [EbSynth](https://ebsynth.com/)                                                                    | Video stylization                 |             |
+| [Maxime Touroute — Live Maker](https://maximetouroute.com/fr/live-maker/)                          | Live performance tool             |             |
+| [OSINT FR — Tools](https://osintfr.com/outils/)                                                    | OSINT toolkit                     |             |
+| [Spout (Zeal)](https://spout.zeal.co/)                                                             | Video sharing between apps        |             |
+| [VFXMeshLab](https://github.com/PudinKiller/VFXMeshLab)                                            | VFX mesh tool                     |             |
+| [pocket-tts (Kyutai)](https://github.com/kyutai-labs/pocket-tts)                                   | Local TTS                         |             |
+| [they_live_adblocker](https://github.com/davmlaw/they_live_adblocker)                              | Adblocker                         |             |
+| [career-ops](https://github.com/santifer/career-ops)                                               | Career tooling                    |             |
+| [Mesh2motion](https://mesh2motion.org)                                                             | Animal rigging                    |             |
+| [Monstermash](https://monstermash.zone/)                                                           | Sketch-to-3D animation            | Animals     |
+| [MediaPipe](https://developers.google.com/mediapipe)                                               | ML perception framework           |             |
+| [Blender MCP](https://www.blender.org/lab/mcp-server/)                                             | MCP server for Blender            | To check    |
+| INKFORM                                                                                            | ?                                 | To classify |
+| [Algorithm Visualizer](https://algorithm-visualizer.org/)                                          | Algorithm viz                     |             |
+| Claude Code Plugin — "Understand Anything"                                                         | Claude Code plugin                | To check    |
+| [claude-carbon methodology](https://github.com/gwittebolle/claude-carbon/blob/main/METHODOLOGY.md) | AI carbon footprint method        |             |
+| [Wario Style Synth](https://www.wario.style/)                                                      | Synth / generative                |             |
+| [ReShade](https://reshade.me/)                                                                     | Post-process injector             |             |
+| Pixie Editor                                                                                       | Pixel art editor                  |             |
+| Insta Mat                                                                                          | Material tool                     | To check    |
+| [Megascans (Quixel)](https://quixel.com/megascans)                                                 | Scanned assets lib                |             |
+| [Brushify](https://www.brushify.io/)                                                               | UE/Unity landscape tools          |             |
+| Dekogon                                                                                            | Game-ready asset lib              |             |
+| Flowscape                                                                                          | 3D landscape painter              |             |
+| GameRig CG Dive                                                                                    | Rigging / tutorials               |             |
+| [Houdini](https://www.sidefx.com/)                                                                 | Procedural 3D                     |             |
+| [Shapes (Freya)](https://acegikmo.com/shapes/)                                                     | Vector graphics lib Unity         |             |
+| [AutoCAD](https://www.autodesk.com/products/autocad)                                               | 2D/3D CAD                         |             |
+| [PCBWay](https://www.pcbway.com/)                                                                  | PCB fab                           |             |
+| [Three.js](https://threejs.org/)                                                                   | WebGL 3D lib                      |             |
+| [Pure Data](https://puredata.info/)                                                                | Visual audio programming          |             |
+| [Max for Live](https://www.ableton.com/en/live/max-for-live/)                                      | Live devices via Max              |             |
+| ExemptCore                                                                                         | ?                                 | To classify |
+| [Chataigne](https://benjamin.kuperberg.fr/chataigne/)                                              | Modular OSC/DMX/MIDI show control |             |
+| [TouchDesigner](https://derivative.ca/)                                                            | Node-based real-time              |             |
+| [DearImGui Unity](https://github.com/realgamessoftware/dear-imgui-unity)                           | ImGui port Unity                  | Debug UI    |
 
-### Installed Tools on a New Setup
-- Blender
-- Git
-- Krita
-- PureRef
-- Python
-- ImageMagick
-- WinScp
-- Putty
-- Obsidian
-- WizTree
-- Everything
-- Spotifast
-- Shotcut
-- ShareX
-- OSB Studio
-- FFmpeg
-- Flux
-- Zed
-- Ccleaner
+## Installed Tools on a New Setup
+
+| Name                                           | Type                  |     |
+| ---------------------------------------------- | --------------------- | --- |
+| [Blender](https://www.blender.org/)            | 3D DCC                |     |
+| [Git](https://git-scm.com/)                    | VCS                   |     |
+| [Krita](https://krita.org/)                    | Painting              |     |
+| [PureRef](https://www.pureref.com/)            | Reference board       |     |
+| [Python](https://www.python.org/)              | Language / runtime    |     |
+| [ImageMagick](https://imagemagick.org/)        | CLI image manip       |     |
+| [WinSCP](https://winscp.net/)                  | SFTP/SCP client       |     |
+| [PuTTY](https://www.putty.org/)                | SSH client            |     |
+| [Obsidian](https://obsidian.md/)               | Markdown notes        |     |
+| [WizTree](https://wiztreefree.com/)            | Disk usage            |     |
+| [Everything](https://www.voidtools.com/)       | Instant file search   |     |
+| [Spotifast](https://spotifast.rocks/download/) | Spotify mod / client  |     |
+| [Shotcut](https://www.shotcut.org/)            | Video editing         |     |
+| [ShareX](https://getsharex.com/)               | Screen capture        |     |
+| [OBS Studio](https://obsproject.com/)          | Recording / streaming |     |
+| [FFmpeg](https://ffmpeg.org/)                  | Media CLI             |     |
+| [Flux](https://justgetflux.com/)               | ?                     |     |
+| [Zed](https://zed.dev/)                        | Code editor           |     |
+| [CCleaner](https://www.ccleaner.com/)          | System cleaner        |     |
