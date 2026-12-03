@@ -134,6 +134,6 @@ Curated tools, learning resources, and references across dev, art, 3D, audio, an
 | [ShareX](https://getsharex.com/)               | Screen capture        |     |
 | [OBS Studio](https://obsproject.com/)          | Recording / streaming |     |
 | [FFmpeg](https://ffmpeg.org/)                  | Media CLI             |     |
-| [Flux](https://justgetflux.com/)               | ?                     |     |
+| [f.lux](https://justgetflux.com/)              | Screen color temperature |     |
 | [Zed](https://zed.dev/)                        | Code editor           |     |
 | [CCleaner](https://www.ccleaner.com/)          | System cleaner        |     |
